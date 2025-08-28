@@ -4,8 +4,9 @@ const gl = canvas.getContext("webgl");
 
 // Resize canvas
 function resize() {
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight;
+  const SCALE = 0.2;
+  canvas.width = Math.floor(window.innerWidth * SCALE) ;
+  canvas.height = Math.floor(window.innerHeight * SCALE);
   gl.viewport(0, 0, canvas.width, canvas.height);
 }
 window.addEventListener("resize", resize);
